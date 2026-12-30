@@ -1,0 +1,15 @@
+[project]
+name = "automation-web-movisat"
+version = "0.1.0"
+description = "Automatización E2E de EcoSAT NP (Movisat) con Playwright + pytest"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.48",
+    "pytest-playwright>=0.5",
+    "pytest-html>=4.1",
+    "python-dotenv>=1.0",
+]
+
+# No se instala como paquete editable (pip install -e .): no se distribuye,
+# solo se ejecuta con pytest desde la raíz del repo. pytest.ini controla la
+# collection; las dependencias se instalan con pip install -r requirements.txt.
